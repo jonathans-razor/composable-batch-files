@@ -9074,4 +9074,26 @@ exit/b
 
 
 
+:_+ Task Manager Family (!fytama)
+
+
+
+::_ (!-tama)
+:tama
+:tmog
+echo. & echo * Task Manager - new.
+set cbf-app=C:\Program Files\Task Manager TMOG\Task Manager.exe
+exit/b
+On Nov-14-2026, I downloaded this from tmog.org
+
+
+
+::_ (!-tama)
+:otama
+echo. & echo * Task Manager - old.
+set cbf-app=%SystemRoot%\system32\taskmgr.exe
+exit/b
+
+
+
 :_ (! ef, !efn)
