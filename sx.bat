@@ -1,4 +1,4 @@
-call st spcx
+call sl spcx
 cls
 echo. 
 

@@ -1,10 +1,11 @@
-call st ap
+call sl ap
 cls
 echo. 
 
 echo * Price log.
 
 echo.
+echo  354  Nov-18-2026
 echo  317  Jul-13-2026  444
 echo  315  Jul-12-2026  414
 echo  313  Jul-6-2026

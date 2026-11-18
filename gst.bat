@@ -1,4 +1,4 @@
-call st goog
+call sl goog
 cls
 echo. 
 
