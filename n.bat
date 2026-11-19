@@ -8789,6 +8789,15 @@ exit/b
 
 
 ::_
+:mrboss
+echo. & echo * %1.
+call an fx>nul
+set cbf-url=https://www.youtube.com/@Mrwhosetheboss/videos
+exit/b
+
+
+
+::_
 :dobr
 echo. & echo * %1.
 call an fx>nul
