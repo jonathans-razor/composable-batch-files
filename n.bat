@@ -9105,4 +9105,13 @@ exit/b
 
 
 
+:_ (!-fvpi)
+:fvpi
+echo. & echo * Favorite pictures.
+call n pi>nul
+set cbf-pt=%cbf-pt%\favorites
+exit/b
+
+
+
 :_ (! ef, !efn)
