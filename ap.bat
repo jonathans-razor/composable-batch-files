@@ -5,6 +5,7 @@ echo.
 echo * Price log.
 
 echo.
+echo  349  Nov-23-2026
 echo  354  Nov-18-2026
 echo  317  Jul-13-2026  444
 echo  315  Jul-12-2026  414

@@ -6776,23 +6776,6 @@ exit/b
 
 
 :_
-:t3g
-
-echo. & echo * Theo Browne.
-
-call n r>nul
-set cbf-pt=%cbf-pt%\t3gallery
-
-set cbf-lh=
-set cbf-srv=
-set cbf-gh=https://github.com/t3dotgg/t3gallery.git
-set cbf-yt=https://www.youtube.com/watch?v=d5x0JCZbAJs
-
-exit/b
-
-
-
-:_
 :vy
 
 echo. & echo * Vuetify.
@@ -8638,9 +8621,10 @@ exit/b
 
 ::_
 :ormy
-echo. & echo * %1.
+:plwo
+echo. & echo * Planet Wonders.
 call an fx>nul
-set cbf-url=https://www.youtube.com/@TheOrdinaryMystery
+https://www.youtube.com/@PlanetWonders777
 exit/b
 
 
@@ -8682,9 +8666,12 @@ exit/b
 
 ::_
 :theo
-echo. & echo * %1.
+echo. & echo * Theo Browne.
 call an fx>nul
-set cbf-url=https://www.youtube.com/@t3dotgg/videos
+set cbf-url=https://www.youtube.com/@theo/videos
+call n r>nul
+set cbf-pt=%cbf-pt%\t3gallery
+set cbf-gh=https://github.com/t3dotgg/t3gallery.git
 exit/b
 
 
