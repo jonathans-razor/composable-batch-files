@@ -47,7 +47,6 @@ call sf dobr
 call sf efp
 call sf fcm
 call sf hidad
-call sf itp
 call sf lasc
 call sf lefr
 call sf mack
@@ -59,7 +58,6 @@ call sf rist
 call sf spra
 call sf stek
 call sf stik
-call sf tele
 call sf tren
 call sf theo
 call sf tobr
