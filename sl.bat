@@ -71,6 +71,8 @@ set cbf-parameter=https://finance.yahoo.com/quote/%cbf-stock%
 
 call r
 
+echo. & echo * Look up stock '%1'.
+
 exit/b
 
 
