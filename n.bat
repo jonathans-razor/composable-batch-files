@@ -353,11 +353,8 @@ Sep-25-2023
 
 :_
 :miss
-
 echo. & echo * Mission.
-
 set cbf-gs=https://docs.google.com/spreadsheets/d/1d1vwKHe2RjbkqmVt8trayVu7YKTzpeutBk2aXa2nxAg/edit#gid=847203255
-
 exit/b
 
 lu:
@@ -7570,7 +7567,7 @@ exit/b
 
 
 :_ (!-ai)
-:ai
+:gsai
 echo. & echo * AI Tools Comparison and Analysis.
 set cbf-gs=https://docs.google.com/spreadsheets/d/19wZRcfEane2XeXJcQb7Mlnu2CbnA5JdaCpmAojKfPyE/edit?gid=0#gid=0
 exit/b
