@@ -9098,4 +9098,13 @@ exit/b
 
 
 
+:_ (!-ce)
+:ce
+echo. & echo * Chess.
+call n educ>nul
+set cbf-png=%cbf-pt%\chess_algebraic_notation.png
+exit/b
+
+
+
 :_ (! ef, !efn)
