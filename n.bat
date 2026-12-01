@@ -8242,7 +8242,7 @@ exit/b
 
 
 
-:_
+:_ (-wlklog)
 :mffl
 :llog
 echo. & echo * Meridian Football Field Lights Log.
@@ -9110,7 +9110,6 @@ exit/b
 :_
 :fold
 echo. & echo * The Fold sci-fi series.
-rem  qq
 set cbf-yt=https://www.youtube.com/playlist?list=PLXBGccpnVXQr-zaOIrGWUGymWeh4c5yzg
 exit/b
 
