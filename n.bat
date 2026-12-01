@@ -1488,8 +1488,9 @@ Mar-1-2020
 
 
 
-::_
+::_ (!-rodr)
 :drro
+:rodr
 echo. & echo * Reach out on dropbox.
 set cbf-pt=%dropbox%\savannah\reach out
 exit/b
@@ -1500,9 +1501,10 @@ Jun-30-2023
 
 
 
-::_
+::_ (!-rold)
 :ldro
 :ro
+:rold
 echo. & echo * Reach out on local drive.
 set cbf-pt=%my documents%\savannah\reach out
 exit/b

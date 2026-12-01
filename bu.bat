@@ -456,3 +456,13 @@ creation date: Sep-3-2026
 
 
 :_
+:mz
+echo. & echo * Immanuel.
+call pn ro>nul
+copy mz.asc c:\a
+exit/b
+creation date: Dec-1-2026
+
+
+
+:_
