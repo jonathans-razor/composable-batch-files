@@ -958,7 +958,7 @@ Jan-24-2018
 
 
 
-::_
+::_ (!-fx)
 :fx
 
 echo. & echo * Firefox.
@@ -9104,6 +9104,32 @@ echo. & echo * Chess.
 call n educ>nul
 set cbf-png=%cbf-pt%\chess_algebraic_notation.png
 exit/b
+
+
+
+:_
+:fold
+echo. & echo * The Fold sci-fi series.
+rem  qq
+set cbf-yt=https://www.youtube.com/playlist?list=PLXBGccpnVXQr-zaOIrGWUGymWeh4c5yzg
+exit/b
+
+Glumlot's The Fold
+
+The Fold: The Fold is a liminal, dreamcore, and retro 1970s sci-fi/fantasy visual and music 
+series created by artist GLUMLOT (Dev Walker).
+
+Overview & Aesthetic
+
+- Style: Moody, grainy AI-generated visuals paired with atmospheric audio and clipped 
+dialogue, evoking forgotten 1970s sci-fi/fantasy broadcasts, liminal spaces, and "foldcore".
+
+- Lore & Imagery: Recurring motifs and locations include The Commons, Thundertop, The Spires, 
+Lumenara, Sacred Indigo, and The Everhalls, featuring robed/hooded figures, surreal 
+landscapes, and entities such as the "Goulith".
+
+- Recent Release: GLUMLOT released the two-minute short The Everhalls on November 29, 2026, 
+sparking renewed discussion around retro AI aesthetics and creative meaning.
 
 
 
