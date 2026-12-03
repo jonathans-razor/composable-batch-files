@@ -48,7 +48,7 @@ Apr-11-2024-1-58-PM
 :read
 cls
 echo. & echo * Show last updated.
-call t ro>nul
+call t drro>nul
 echo.
 type last-updated.txt
 exit/b
@@ -59,7 +59,7 @@ exit/b
 :read-log
 cls
 echo. & echo * Show last updated log.
-call t ro>nul
+call t drro>nul
 echo.
 type last-updated-log.txt
 exit/b
@@ -70,7 +70,7 @@ exit/b
 :write
 cls
 echo. & echo * Update last updated.
-call t ro>nul
+call t drro>nul
 call dt>nul
 type %cbf-fn%>last-updated.txt
 echo From Computer: %computername%>>last-updated.txt

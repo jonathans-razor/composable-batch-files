@@ -1506,7 +1506,6 @@ Jun-30-2023
 :ro
 :rold
 echo. & echo * Reach out on local drive.
-rem qq
 set cbf-pt=%my documents%\savannah\reach out
 exit/b
 
@@ -8855,6 +8854,7 @@ exit/b
 
 
 ::_ (!-yt)
+:spyt
 :ytsp
 echo. & echo * YouTube sphere.
 set cbf-gs=https://docs.google.com/spreadsheets/d/1InLSx-dKjP_Ze3kKYWPcnj-1vLJvh76oDUJf36VonQk/edit?gid=0#gid=0
