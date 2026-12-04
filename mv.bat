@@ -30,6 +30,7 @@ echo          cp  Move file in the current directory to nickname-specified path.
 echo         cps  Move file in the current directory to nickname-specified path ^
                   and stay in current folder.
 echo         cpa  Move all files in the current directory to nickname-specified 
+echo        dest  Move to history folder.
 echo          pc  Overarching podcast mover.
 
 exit/b
@@ -338,6 +339,42 @@ if "%~1"=="cp" (
 
 exit/b
 
+:help
+
+echo. & echo * Parameter Description(s):
+echo. & echo   Parameter 2: Current folder filename.
+echo   Parameter 3: Target folder alias.
+
+exit/b
+
+
+
+:_
+:hist
+
+exit/b  This function is still under construction. Dec-4-2026 *****************************
+
+echo. & echo * Move to history folder.
+
+if "%~2" == "?" goto help
+if "%~2" == "" goto help
+if "%~3" == "" goto help
+
+call pn %3
+set cbf-pt=%cbf-pt%\history
+
+if errorlevel 1 exit/b
+
+@echo on
+move "%~2" "%cbf-pt%"
+@echo off
+
+if errorlevel 1 exit/b
+
+call t %3
+dir "%~2"
+
+exit/b
 
 :help
 
