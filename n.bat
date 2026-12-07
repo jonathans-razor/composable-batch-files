@@ -8811,6 +8811,15 @@ exit/b
 
 
 ::_
+:migi
+echo. & echo * %1.
+call an fx>nul
+set cbf-url=https://www.youtube.com/@Michael-Girdley/videos
+exit/b
+
+
+
+::_
 :tobr
 echo. & echo * %1.
 call an fx>nul

@@ -51,6 +51,7 @@ call sf lasc
 call sf lefr
 call sf mack
 call sf maka
+call sf migi
 call sf ormy
 call sf pide
 call sf reen
