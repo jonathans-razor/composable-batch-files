@@ -9144,4 +9144,12 @@ sparking renewed discussion around retro AI aesthetics and creative meaning.
 
 
 
+:_ (!-carc)
+:carc
+echo. & echo * Carcassonne.
+set cbf-gs=https://docs.google.com/spreadsheets/d/1Dc2z05Hj77piMWFg4_smlcDoQZz6VwyZB4HzOoBCiVo/edit?gid=0#gid=0
+exit/b
+
+
+
 :_ (! ef, !efn)
