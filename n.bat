@@ -8853,6 +8853,15 @@ exit/b
 
 
 
+::_ (!-np)
+:np
+echo. & echo * Now playing
+call an fx>nul
+set cbf-url=https://www.youtube.com/playlist?list=PLYuhYtHdaTnY
+exit/b
+
+
+
 ::_
 :ythp
 echo. & echo * YouTube home page.
