@@ -9152,4 +9152,12 @@ exit/b
 
 
 
+:_ (!-wlg)
+:wlg
+echo. & echo * Grocery wish list.
+set cbf-gs=https://docs.google.com/spreadsheets/d/1FSiet19yOmHUz4bPDIVWhf7cWHcb_N9_uda_kejMmw4/edit?gid=0#gid=0
+exit/b
+
+
+
 :_ (! ef, !efn)
