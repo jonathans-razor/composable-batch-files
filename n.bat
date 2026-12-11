@@ -8955,6 +8955,25 @@ exit/b
 
 
 
+::_ (funny-video-series)
+:egpy
+:egvpy
+echo. & echo * Eric's video playlist. (skw eric's playlist)
+call an fx>nul
+set cbf-url=https://www.youtube.com/playlist?list=PLV-KEAAMgUZANEgK4dZOLj5SRkUTJjVbc
+exit/b
+
+
+
+::_
+:egmpy
+echo. & echo * Eric's music playlist. (skw Eric Music Only)
+call an fx>nul
+set cbf-url=https://www.youtube.com/playlist?list=PLV-KEAAMgUZAy-_z22oLiGN4nYpC9b9Y7
+exit/b
+
+
+
 ::_
 :wl
 echo. & echo * Watch later.
@@ -8978,16 +8997,6 @@ exit/b
 echo. & echo * YouTube history.
 call an fx>nul
 set cbf-url=https://www.youtube.com/feed/history
-exit/b
-
-
-
-::_ (funny-video-series)
-:egvpy
-:vpyeg
-echo. & echo * Eric's video playlist.
-call an fx>nul
-set cbf-url=https://www.youtube.com/playlist?list=PLV-KEAAMgUZANEgK4dZOLj5SRkUTJjVbc
 exit/b
 
 
