@@ -8920,7 +8920,7 @@ exit/b
 
 
 
-:_+ Favorite YouTube Channels (!fycfv, !-yt)
+:_+ Favorite YouTube Channels (!-fv, !fycfv, !-yt)
 
 
 
@@ -8951,6 +8951,20 @@ exit/b
 
 
 
+:_+ Favorite YouTube Channels 2 (!-fv, !fycfv2)
+
+
+
+::_
+:hodg
+:hotw
+echo. & echo * Hodgetwins Bodycams.
+call an fx>nul
+set cbf-url=https://www.youtube.com/@HodgeTwins1776/videos
+exit/b
+
+
+
 :_+ Popular Playlists Family (!fycpop)
 
 
@@ -8958,6 +8972,7 @@ exit/b
 ::_ (funny-video-series)
 :egpy
 :egvpy
+:py
 echo. & echo * Eric's video playlist. (skw eric's playlist)
 call an fx>nul
 set cbf-url=https://www.youtube.com/playlist?list=PLV-KEAAMgUZANEgK4dZOLj5SRkUTJjVbc
@@ -9032,7 +9047,16 @@ exit/b
 
 
 
-:_
+::_
+:subsa
+echo. & echo * YouTube Subscriptions - all.
+call an fx>nul
+set cbf-url= https://www.youtube.com/feed/channels
+exit/b
+
+
+
+::_
 :fv
 echo. & echo * Open favorite YouTube channels. Run %1.bat.
 set cbf-batch-file=x
@@ -9040,7 +9064,7 @@ exit/b
 
 
 
-:_
+::_
 :fv2
 echo. & echo * Run %1.bat.
 set cbf-batch-file=x
