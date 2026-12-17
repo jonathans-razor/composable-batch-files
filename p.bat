@@ -68,21 +68,21 @@ call t cbf || exit/b
 call g dirt || exit/b
 
 :
-call sep aa-diamond-bridge
-call t f || exit/b
-call g dirt || exit/b
-
-:
-call sep aa-diamond-bridge
-call t vu || exit/b
-call g dirt || exit/b
-
-:
 rem echo. & echo * Exiting here ***************************************.
 call rf>nul
 echo.
 echo.
 exit/b
+
+:
+rem call sep aa-diamond-bridge
+rem call t f || exit/b
+rem call g dirt || exit/b
+
+:
+rem call sep aa-diamond-bridge
+rem call t vu || exit/b
+rem call g dirt || exit/b
 
 :
 call sep aa-diamond-bridge
