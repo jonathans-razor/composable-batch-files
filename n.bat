@@ -9086,14 +9086,15 @@ exit/b
 
 
 ::_ (!-gem)
+:aig
 :ig
 echo. & echo * Gemini Image generation.
-set cbf-url=https://gemini.google.com/app
+set cbf-url=https://gemini.google.com/image
 exit/b
 
 
 
-::_
+::_ (!-arg)
 :arg
 :aarg
 echo. & echo * Aaarggh.
