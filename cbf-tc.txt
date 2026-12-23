@@ -47,6 +47,7 @@ browser-  Defines the behavior of calling browsers.
      col  Shell window colors operations.
   concop  Create a conflict copy report.
       cp  Copy files.
+     cpj  Leverages j.bat with an n.bat function.
      cpr  Surf to Create Pull Request page.
       cs  File contents search.
       ct  Wrapper around type command.

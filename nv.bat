@@ -5,6 +5,7 @@ echo.
 echo * Nvidia Price log.
 
 echo.
+echo  136  Dec-23-2026
 echo  141  Dec-20-2026
 echo  166  Nov-23-2026
 echo  152  Nov-18-2026
