@@ -9196,4 +9196,12 @@ exit/b
 
 
 
+:_
+:shon
+echo. & echo * Online Shopping.
+set cbf-pt=%dropbox%\online shopping
+exit/b
+
+
+
 :_ (! ef, !efn)
