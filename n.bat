@@ -8833,14 +8833,6 @@ exit/b
 
 
 ::_
-:gs
-echo. & echo * Google Sheets.
-set cbf-gs=https://docs.google.com/spreadsheets/u/1/
-exit/b
-
-
-
-::_
 :gsbu
 echo. & echo * Google Sheets backup folder.
 call n bu>nul
