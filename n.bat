@@ -7571,6 +7571,7 @@ exit/b
 :_ (!-ai)
 :ai
 echo. & echo * AI Tools Comparison and Analysis.
+set cbf-pt=%dropbox%\ai
 set cbf-gs=https://docs.google.com/spreadsheets/d/19wZRcfEane2XeXJcQb7Mlnu2CbnA5JdaCpmAojKfPyE/edit?gid=0#gid=0
 exit/b
 
