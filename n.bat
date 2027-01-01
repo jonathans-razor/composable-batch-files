@@ -2775,7 +2775,7 @@ online comparison tool
 :_
 :jo
 
-echo. & echo * Jonathan
+echo. & echo * Jonathan. More personal data is stored in this folder.
 
 call n dr>nul
 set cbf-pt=%cbf-pt%\jonathan
@@ -2783,7 +2783,8 @@ set cbf-pt=%cbf-pt%\jonathan
 exit/b
 
 lu:
- Oct-13-2023
+Jan-1-2027
+Oct-13-2023
 
 
 
@@ -8173,7 +8174,7 @@ fcd: Sep-1-2026
 :f3
 :f4
 echo. & echo * %1.txt.
-call n ro>nul
+call n drmi>nul
 set cbf-fn=%cbf-pt%\%1.txt
 exit/b
 
@@ -9202,6 +9203,15 @@ exit/b
 :shon
 echo. & echo * Online Shopping.
 set cbf-pt=%dropbox%\online shopping
+exit/b
+
+
+
+:_
+:drmi
+echo. & echo * Dropbox Miscellany.
+call n dr>nul
+set cbf-pt=%cbf-pt%\miscellany
 exit/b
 
 
