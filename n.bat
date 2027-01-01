@@ -1007,7 +1007,6 @@ Feb-12-2020
 
 
 ::_
-:ed
 :edge
 
 echo. & echo * Microsoft Edge browser.
