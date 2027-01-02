@@ -4037,36 +4037,6 @@ Mar-19-2024
 
 
 
-:_
-:lu
-:ulul
-:update_lu
-
-echo. & echo * Update the last_updated_log.txt.
-
-rem echo 9.
-date /t>%temp%\date_9.txt
-set /p date_9=<%temp%\date_9.txt
-rem echo %date_9%
-
-rem echo 10.
-time /t>%temp%\time_10.txt
-set /p time_10=<%temp%\time_10.txt
-rem echo %time_10%
-
-rem set combined_12=%2 - %computername% - %date_9%%time_10%
-set combined_12=%date_9%%time_10% - %computername%
-
-echo.>>%share-zone%\last_updated_log.txt
-echo %combined_12%>>%share-zone%\last_updated_log.txt
-
-exit/b
-
-lu:
-Feb-8-2019
-
-
-
 :_+ Expand and Compose Family (!fcexpa)
 
 
@@ -4885,6 +4855,36 @@ call t a
 cls
 code
 exit/b
+
+
+
+:_
+:lu
+:ulul
+:update_lu
+
+echo. & echo * Update the last_updated_log.txt.
+
+rem echo 9.
+date /t>%temp%\date_9.txt
+set /p date_9=<%temp%\date_9.txt
+rem echo %date_9%
+
+rem echo 10.
+time /t>%temp%\time_10.txt
+set /p time_10=<%temp%\time_10.txt
+rem echo %time_10%
+
+rem set combined_12=%2 - %computername% - %date_9%%time_10%
+set combined_12=%date_9%%time_10% - %computername%
+
+echo.>>%share-zone%\last_updated_log.txt
+echo %combined_12%>>%share-zone%\last_updated_log.txt
+
+exit/b
+
+lu:
+Feb-8-2019
 
 
 

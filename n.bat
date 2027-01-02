@@ -2788,7 +2788,7 @@ Oct-13-2023
 
 
 :_
-:mi
+:jomi
 
 echo. & echo * Miscellany
 
@@ -4543,217 +4543,6 @@ set cbf-url=
 set cbf-
 
 exit/b
-
-
-
-:_+ CBF Testing
-
-
-
-::_
-:lu
-
-echo. & echo * From %0: last updated: Mar-12-2024-11-31-AM
-
-exit/b
-
-
-
-::_
-:k
-:test
-
-echo. & echo * Test kangaroo. Jump. Jump. Jump around. Kangaroo Koke machine.
-
-call n aa>nul
-set cbf-pt=%cbf-pt%\k\te st
-
-set cbf-app=%cbf-pt%\j1.txta
-set cbf-ex=%cbf-pt%\j1.xlsx
-rem set cbf-fn=%cbf-pt%\j1.txt
-set cbf-fn=%cbf-pt%\hard file (5).txt
-set cbf-jpg=%cbf-pt%\j1.jpg
-set cbf-png=%cbf-pt%\j1.png
-rem set cbf-png=%cbf-pt%\hard file (77).png
-
-exit/b
-
-
-
-::_
-:aat
-
-echo. & echo * aa test.
-
-call n aa>nul
-set cbf-pt=%cbf-pt%\test
-
-exit/b
-
-
-
-::_
-:caret
-:cubed-caret
-:hat-trick
-:hatr
-
-echo. & echo * The triple hat/caret seems to work for URLS!
-
-rem This works! Oct-10-2023
-set cbf-url=https://www.bing.com/search?q=Bing+AI^^^&showconv=1
-set cbf-url=https://leetcode.com/problemset/?difficulty=EASY^^^&page=2
-
-exit/b
-
-skw:
-triple caret
-triple hat works
-
-
-
-::_
-:amp
-:ambu
-:ampe-bug
-:wlcbf
-
-echo. & echo * Get ampersands to work in cbf-urls. For example, get "sf wlcbf" to work. It has an ampersand in the cbf-url string.
-
-rem This works! Oct-10-2023
-set cbf-url=https://www.bing.com/search?q=Bing+AI^^^&showconv=1
-
-echo.
-echo * cbf-url: %cbf-url%%cbf-url2%%cbf-url3%
-
-exit/b
-
-lu:
-Sep-5-2021
-
-skw:
-hat trick
-cbf-testing
-triple caret
-test-cbf
-test cbf
-triple hat works
-
-Double quoates didn't work.
-set cbf-url=https://www.bing.com/search?q=Bing+AI"&"showconv=1
-
-set cbf-url1=https://www.bing.com/search?q=Bing+AI
-set cbf-url2=%%&
-set cbf-url3=showconv=1
-
-set cbf-url=https://www.bing.com/search?q=Bing+AI%%38showconv=1
-
-Double backslash doesn't work.
-set cbf-url=https://www.bing.com/search?q=Bing+AI\\&showconv=1
-
-Slash doesn't work.
-set cbf-url=https://www.bing.com/search?q=Bing+AI/&showconv=1
-
-Backslash doesn't work.
-set cbf-url=https://www.bing.com/search?q=Bing+AI\&showconv=1
-
-Original Oct-9-2023 - Doesn't work.
-set cbf-url=https://www.bing.com/search?q=Bing+AI&showconv=1
-
-rem This is a copy of the original, listed at the bottom.
-set cbf-url=https://www.youtube.com/watch?v=w7ejDZ8SWv8&list=WL&index=10&t=831s
-
-set cbf-url=https://www.youtube.com
-
-rem This is the original minus everything to the right of the first ampersand.
-rem Result? Same friggin link.
-set cbf-url=https://www.youtube.com/watch?v=w7ejDZ8SWv8
-
-rem This is the original.
-set cbf-url=https://www.youtube.com/watch?v=w7ejDZ8SWv8&list=WL&index=10&t=831s
-
-
-
-::_
-:t1
-
-echo. & echo * Test folder.
-
-set cbf-pt=d:\aa
-
-exit/b
-
-
-
-::_
-:t2
-
-echo. & echo * Test 2.
-
-set cbf-pt=%dropbox%\it\composable-batch-files
-
-exit/b
-
-lu:
-Jan-26-2024
-
-
-
-::_
-:bog
-:bogu
-:bogus
-echo. & echo * Bogus CBF for error testing.
-call n a
-set cbf-fn=%cbf-pt%\j 5.txt
-exit/b
-lu:
-Mar-31-2022
-
-
-
-::_
-:obf
-
-echo. & echo * An overcomplicated(?) way to call a batch file.
-
-call n cbf>nul
-
-set cbf-pt=%cbf-pt%\%cbf-pd%
-set cbf-app=%cbf-pt%\t.bat
-
-exit/b
-
-lu:
-Aug-18-2021
-
-
-
-::_
-:repa
-
-echo. & echo * Relative path.
-
-set cbf-pt=\test\integration
-
-exit/b
-
-lu:
-Mar-31-2022
-
-
-
-::_
-:el-test
-
-echo. & echo * Test where error level 4 is coming from.
-rem call n vdi>nul
-set cbf-fn=%cbf-pt%\Miscellany\message-to-xps.txt
-
-exit/b
-
-lu:
-Jan-31-2022
 
 
 
@@ -9208,10 +8997,222 @@ exit/b
 
 :_
 :drmi
+:mi
 echo. & echo * Dropbox Miscellany.
 call n dr>nul
 set cbf-pt=%cbf-pt%\miscellany
 exit/b
+
+
+
+:_+ CBF Testing
+
+
+
+::_
+:old-lu
+
+echo. & echo * From %0: last updated: Mar-12-2024-11-31-AM
+
+exit/b
+
+
+
+::_
+:k
+:test
+
+echo. & echo * Test kangaroo. Jump. Jump. Jump around. Kangaroo Koke machine.
+
+call n aa>nul
+set cbf-pt=%cbf-pt%\k\te st
+
+set cbf-app=%cbf-pt%\j1.txta
+set cbf-ex=%cbf-pt%\j1.xlsx
+rem set cbf-fn=%cbf-pt%\j1.txt
+set cbf-fn=%cbf-pt%\hard file (5).txt
+set cbf-jpg=%cbf-pt%\j1.jpg
+set cbf-png=%cbf-pt%\j1.png
+rem set cbf-png=%cbf-pt%\hard file (77).png
+
+exit/b
+
+
+
+::_
+:aat
+
+echo. & echo * aa test.
+
+call n aa>nul
+set cbf-pt=%cbf-pt%\test
+
+exit/b
+
+
+
+::_
+:caret
+:cubed-caret
+:hat-trick
+:hatr
+
+echo. & echo * The triple hat/caret seems to work for URLS!
+
+rem This works! Oct-10-2023
+set cbf-url=https://www.bing.com/search?q=Bing+AI^^^&showconv=1
+set cbf-url=https://leetcode.com/problemset/?difficulty=EASY^^^&page=2
+
+exit/b
+
+skw:
+triple caret
+triple hat works
+
+
+
+::_
+:amp
+:ambu
+:ampe-bug
+:wlcbf
+
+echo. & echo * Get ampersands to work in cbf-urls. For example, get "sf wlcbf" to work. It has an ampersand in the cbf-url string.
+
+rem This works! Oct-10-2023
+set cbf-url=https://www.bing.com/search?q=Bing+AI^^^&showconv=1
+
+echo.
+echo * cbf-url: %cbf-url%%cbf-url2%%cbf-url3%
+
+exit/b
+
+lu:
+Sep-5-2021
+
+skw:
+hat trick
+cbf-testing
+triple caret
+test-cbf
+test cbf
+triple hat works
+
+Double quoates didn't work.
+set cbf-url=https://www.bing.com/search?q=Bing+AI"&"showconv=1
+
+set cbf-url1=https://www.bing.com/search?q=Bing+AI
+set cbf-url2=%%&
+set cbf-url3=showconv=1
+
+set cbf-url=https://www.bing.com/search?q=Bing+AI%%38showconv=1
+
+Double backslash doesn't work.
+set cbf-url=https://www.bing.com/search?q=Bing+AI\\&showconv=1
+
+Slash doesn't work.
+set cbf-url=https://www.bing.com/search?q=Bing+AI/&showconv=1
+
+Backslash doesn't work.
+set cbf-url=https://www.bing.com/search?q=Bing+AI\&showconv=1
+
+Original Oct-9-2023 - Doesn't work.
+set cbf-url=https://www.bing.com/search?q=Bing+AI&showconv=1
+
+rem This is a copy of the original, listed at the bottom.
+set cbf-url=https://www.youtube.com/watch?v=w7ejDZ8SWv8&list=WL&index=10&t=831s
+
+set cbf-url=https://www.youtube.com
+
+rem This is the original minus everything to the right of the first ampersand.
+rem Result? Same friggin link.
+set cbf-url=https://www.youtube.com/watch?v=w7ejDZ8SWv8
+
+rem This is the original.
+set cbf-url=https://www.youtube.com/watch?v=w7ejDZ8SWv8&list=WL&index=10&t=831s
+
+
+
+::_
+:t1
+
+echo. & echo * Test folder.
+
+set cbf-pt=d:\aa
+
+exit/b
+
+
+
+::_
+:t2
+
+echo. & echo * Test 2.
+
+set cbf-pt=%dropbox%\it\composable-batch-files
+
+exit/b
+
+lu:
+Jan-26-2024
+
+
+
+::_
+:bog
+:bogu
+:bogus
+echo. & echo * Bogus CBF for error testing.
+call n a
+set cbf-fn=%cbf-pt%\j 5.txt
+exit/b
+lu:
+Mar-31-2022
+
+
+
+::_
+:obf
+
+echo. & echo * An overcomplicated(?) way to call a batch file.
+
+call n cbf>nul
+
+set cbf-pt=%cbf-pt%\%cbf-pd%
+set cbf-app=%cbf-pt%\t.bat
+
+exit/b
+
+lu:
+Aug-18-2021
+
+
+
+::_
+:repa
+
+echo. & echo * Relative path.
+
+set cbf-pt=\test\integration
+
+exit/b
+
+lu:
+Mar-31-2022
+
+
+
+::_
+:el-test
+
+echo. & echo * Test where error level 4 is coming from.
+rem call n vdi>nul
+set cbf-fn=%cbf-pt%\Miscellany\message-to-xps.txt
+
+exit/b
+
+lu:
+Jan-31-2022
 
 
 
